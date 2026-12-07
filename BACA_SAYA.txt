@@ -1,0 +1,16 @@
+CARA PASANG (XAMPP/Laragon)
+1. Salin folder jurnal_guru ke htdocs (XAMPP) atau www (Laragon).
+2. Buka phpMyAdmin > tab Import > pilih database.sql > Go.
+3. Jika user/password MySQL berbeda, ubah di config.php.
+4. Buka http://localhost/jurnal_guru/login.php > Daftar > Masuk.
+5. Cetak: klik tombol "Cetak / Simpan PDF" (pilih ukuran A4, matikan Header/Footer browser).
+
+PANEL ADMIN
+- Akun yang pertama kali mendaftar otomatis menjadi ADMIN. Setelah login, admin langsung masuk ke admin.php.
+- Jika database lama sudah berisi akun, akun dengan ID terkecil (yang pertama dibuat) otomatis menjadi admin.
+- Admin dapat: melihat ringkasan & grafik (admin.php), melihat/mencari/mencetak/menghapus semua jurnal dan
+  mengunduh rekap CSV untuk Excel (admin_jurnal.php), serta menambah akun, mengubah peran, mereset password,
+  dan menghapus akun guru (admin_guru.php).
+- Admin lain bisa dibuat dari menu Kelola Guru > "Jadikan Admin". Pendaftaran umum selalu menghasilkan akun Guru.
+- Ganti admin lewat phpMyAdmin (jika terkunci): UPDATE users SET role='admin' WHERE email='email@anda.com';
+- File CSV memakai pemisah titik koma (;) sesuai Excel berbahasa Indonesia. Jika kolom menyatu, pakai Data > Text to Columns.
